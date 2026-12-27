@@ -1,6 +1,6 @@
 # Kubernetes com microsserviços — Alura Food
 
-[![CI](https://github.com/KauanDiNubila/kubernetes-microsservicos-alura/actions/workflows/ci.yml/badge.svg)](https://github.com/KauanDiNubila/kubernetes-microsservicos-alura/actions/workflows/ci.yml)
+[![CI](https://github.com/Kauan-Di/kubernetes-microsservicos-alura/actions/workflows/ci.yml/badge.svg)](https://github.com/Kauan-Di/kubernetes-microsservicos-alura/actions/workflows/ci.yml)
 
 Projeto de estudo desenvolvido durante o curso [Kubernetes e microsserviços: subindo e gerenciando a aplicação](https://cursos.alura.com.br/course/kubernetes-microsservicos-subindo-gerenciando-aplicacao), da Alura. O código das aplicações (Alura Food) é o material base do curso; o foco do repositório é a parte de Kubernetes: empacotar os serviços em imagens Docker e subir tudo em um cluster.
 
